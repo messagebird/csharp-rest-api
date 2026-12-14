@@ -1,5 +1,10 @@
-MessageBird's REST API for C#
+MessageBird REST API for C# (legacy)
 ===============================
+
+> **Starting a new project?** Bird doesn't have a C# SDK yet. Call the [Bird API](https://bird.com/docs/api) over HTTPS for email, SMS and WhatsApp (see the [curl quickstart](https://bird.com/docs/get-started/quickstarts/curl/email)), or use one of [Bird's SDKs](https://bird.com/docs/sdks) for TypeScript, Python, Go or PHP.
+>
+> **Already using MessageBird?** This library keeps working with the MessageBird REST API (`rest.messagebird.com`) and your existing access keys. Keys don't carry over: Bird API keys (`bk_…`, `bm_…`) work only with the Bird API.
+
 This repository contains the open source C# client for MessageBird's REST API. Documentation can be found at: https://developers.messagebird.com.
 
 ![build status](https://github.com/messagebird/csharp-rest-api/actions/workflows/test.yml/badge.svg?branch=master)
